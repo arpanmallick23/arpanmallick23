@@ -1,6 +1,6 @@
 # Hi, I'm Arpan Mallick 👋
 
-### Full-Stack Developer | Java | MERN Stack | Problem Solver
+### Full-Stack Developer | Java | React | Node.js | NestJS | Problem Solver
 
 I'm a final-year B.Tech Computer Science student passionate about building scalable web applications and solving real-world problems through technology.
 
